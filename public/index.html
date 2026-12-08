@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18"><meta name="description" content="Private cloud chat studio powered by NVIDIA Nemotron.">
+  <title>Nemotron Cloud Studio</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><a class="brand" href="/"><span class="mark">N</span><span>Nemotron <b>Cloud Studio</b></span></a><div class="top-right"><span class="model-pill">NVIDIA · Nemotron 3 Ultra 550B</span><button id="logout" class="ghost hidden">Sign out</button></div></header>
+    <section id="loginView" class="login-card">
+      <div class="eyebrow">PRIVATE CLOUD WORKSPACE</div><h1>Think beyond limits.</h1><p class="muted">Sign in to your private Nemotron workspace. Inference runs through NVIDIA's hosted API—not on your computer.</p>
+      <form id="loginForm"><label for="password">Workspace password</label><input id="password" type="password" autocomplete="current-password" required placeholder="Enter access password"><button class="primary" type="submit">Open workspace <span>→</span></button><p id="loginError" class="error"></p></form>
+    </section>
+    <section id="chatView" class="workspace hidden">
+      <div class="welcome"><div class="eyebrow">NEMOTRON 3 ULTRA</div><h1>Your ideas, at scale.</h1><p class="muted">Ask complex questions, explore ideas, or work through technical problems.</p></div>
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <form id="chatForm" class="composer"><textarea id="prompt" rows="3" placeholder="Message Nemotron…" required></textarea><div class="composer-bottom"><span class="muted small">Enter to send · Shift+Enter for a new line</span><button id="send" class="primary send" type="submit">Send ↑</button></div></form>
+      <p class="disclaimer">Responses may be inaccurate. Verify important information.</p>
+    </section>
+    <footer>Nemotron Cloud Studio <span>·</span> Powered by NVIDIA API <span>·</span> Hosted on Cloudflare Workers</footer>
+  </main><script src="/app.js"></script>
+</body></html>
