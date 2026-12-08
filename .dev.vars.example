@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local development. Never commit real secrets.
+NVIDIA_API_KEY=replace_with_a_new_nvidia_api_key
+APP_PASSWORD=replace_with_a_long_unique_password
+SESSION_SECRET=replace_with_at_least_32_random_bytes
